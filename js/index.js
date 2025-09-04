@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const API_URL = "https://e4b012861122.ngrok-free.app";
+    const API_URL = "https://e4b012861122.ngrok-free.app/api/books";
 
     // Seleccionar los elementos del DOM
     const form = document.getElementById("book-form");
